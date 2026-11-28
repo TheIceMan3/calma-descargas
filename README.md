@@ -3,6 +3,8 @@
 Aplicaciones de **Calma**, supervisión familiar para Android (coste 0 €, sin Google Play).
 Aquí solo se publican los APK; el código fuente es privado.
 
+**Acceso solo por invitación:** para empezar a usar Calma hace falta un código de alta que entrega el autor. Sin código, la app no se puede usar.
+
 | App | Para | Descarga directa (última versión) |
 |---|---|---|
 | **Calma Familia** | Móvil de los padres (Android 8+) | https://github.com/TheIceMan3/calma-descargas/releases/latest/download/calma-padres.apk |
@@ -28,4 +30,4 @@ QR para descargar **Calma Familia** en el móvil de los padres:
 
 `version.json` indica la última versión publicada de cada app.
 
-© Calma · Pablo Moreno
+© 2026 Pablo Moreno · Todos los derechos reservados. Ver [LICENSE](LICENSE).
